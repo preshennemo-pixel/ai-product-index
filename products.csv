@@ -1,0 +1,5 @@
+product_id,name,company,primary_function,category,target_user,decision_stage,integration_level,pricing_model,source_url,last_verified
+chatgpt-plus,ChatGPT Plus,OpenAI,"Provides conversational intelligence with real-time web access and tool execution.","General Purpose AI Assistant","knowledge workers, developers, researchers",think,api,subscription,https://chat.openai.com,2026-01-30
+claude-3-5-sonnet,Claude 3.5 Sonnet,Anthropic,"Provides advanced reasoning, coding assistance, and nuance-heavy content generation.","General Purpose AI Assistant","developers, writers, researchers",think,api,freemium,https://claude.ai,2026-01-30
+perplexity-pro,Perplexity Pro,Perplexity AI,"Synthesizes real-time web search results into cited, natural language answers.","AI Search Engine","knowledge workers, students, researchers",decide,api,subscription,https://perplexity.ai,2026-01-30
+fireflies-ai,Fireflies.ai,Fireflies,"Transcribes, summarizes, and analyzes voice conversations from meetings.","Transcription & Meeting Intelligence","teams, managers, sales professionals",automate,embedded,freemium,https://fireflies.ai,2026-01-30

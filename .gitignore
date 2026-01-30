@@ -1,0 +1,23 @@
+# AI Product Index - Gitignore
+
+# Local ZIP artifacts
+AI_Product_Index_v1.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Terminal / OS
+.DS_Store
+Thumbs.db
+
+# Agentic Logs (if any)
+.gemini/
+.agent/
+task.md
+implementation_plan.md
+walkthrough.md

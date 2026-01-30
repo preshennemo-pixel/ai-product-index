@@ -1,0 +1,54 @@
+[
+    {
+        "product_id": "chatgpt-plus",
+        "name": "ChatGPT Plus",
+        "company": "OpenAI",
+        "primary_function": "Provides conversational intelligence with real-time web access and tool execution.",
+        "category": "General Purpose AI Assistant",
+        "target_user": "knowledge workers, developers, researchers",
+        "decision_stage": "think",
+        "integration_level": "api",
+        "pricing_model": "subscription",
+        "source_url": "https://chat.openai.com",
+        "last_verified": "2026-01-30"
+    },
+    {
+        "product_id": "claude-3-5-sonnet",
+        "name": "Claude 3.5 Sonnet",
+        "company": "Anthropic",
+        "primary_function": "Provides advanced reasoning, coding assistance, and nuance-heavy content generation.",
+        "category": "General Purpose AI Assistant",
+        "target_user": "developers, writers, researchers",
+        "decision_stage": "think",
+        "integration_level": "api",
+        "pricing_model": "freemium",
+        "source_url": "https://claude.ai",
+        "last_verified": "2026-01-30"
+    },
+    {
+        "product_id": "perplexity-pro",
+        "name": "Perplexity Pro",
+        "company": "Perplexity AI",
+        "primary_function": "Synthesizes real-time web search results into cited, natural language answers.",
+        "category": "AI Search Engine",
+        "target_user": "knowledge workers, students, researchers",
+        "decision_stage": "decide",
+        "integration_level": "api",
+        "pricing_model": "subscription",
+        "source_url": "https://perplexity.ai",
+        "last_verified": "2026-01-30"
+    },
+    {
+        "product_id": "fireflies-ai",
+        "name": "Fireflies.ai",
+        "company": "Fireflies",
+        "primary_function": "Transcribes, summarizes, and analyzes voice conversations from meetings.",
+        "category": "Transcription & Meeting Intelligence",
+        "target_user": "teams, managers, sales professionals",
+        "decision_stage": "automate",
+        "integration_level": "embedded",
+        "pricing_model": "freemium",
+        "source_url": "https://fireflies.ai",
+        "last_verified": "2026-01-30"
+    }
+]
